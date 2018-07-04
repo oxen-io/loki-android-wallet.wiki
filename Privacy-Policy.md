@@ -1,4 +1,3 @@
-<h1>Privacy Policy</h1>
 <p>This page informs you of our policies regarding the collection, use and disclosure of personal information we receive from users of our app (Loki Wallet). </p>
 <p>By using the app, you agree to the collection and use of information in accordance with this policy.</p>
 
@@ -20,4 +19,4 @@
 <p>This Privacy Policy was last updated: 4th July, 2018.</p>
 
 <h2>Contact Us</h2>
-<p>If you have any questions about our privacy policy, or how your data is being collected and processed, please e-mail privacy@wallet.loki.network.</p>                  
+<p>If you have any questions about our privacy policy, or how your data is being collected and processed, please e-mail team@loki.network.</p>                  
